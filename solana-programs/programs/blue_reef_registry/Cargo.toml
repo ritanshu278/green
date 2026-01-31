@@ -1,0 +1,19 @@
+[package]
+name = "blue_reef_registry"
+version = "0.1.0"
+description = "Blue Reef Registry Program for Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "blue_reef_registry"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.32.1"

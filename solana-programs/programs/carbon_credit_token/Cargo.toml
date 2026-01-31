@@ -1,0 +1,20 @@
+[package]
+name = "carbon_credit_token"
+version = "0.1.0"
+description = "Carbon Credit Token Program for Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "carbon_credit_token"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
